@@ -1,22 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><div><div></div><div><div><p><span>OK SIA 😭 Here's </span><span><span><strong>what each Kali tool actually does, when you should use it, and how to open it.</strong></span></span></p><h2><span><strong>1. Reverse engineering (RE)</strong></span></h2><div><div>
-Tool | What it does | Command
--- | -- | --
-Ghidra | Converts compiled executables into readable C-like pseudocode | ghidra
-GDB | Examines a program while it's running | gdb ./program
-JADX | Converts Android APK files into Java-like code | jadx-gui app.apk
-Apktool | Examines Android application resources | apktool d app.apk
-Strings | Finds readable text inside binaries | strings chall
-Objdump | Displays assembly instructions | objdump -d chall
-Readelf | Displays Linux executable structure | readelf -h chall
-NM | Displays available function and symbol names | nm chall
-
-</div></div><h2><span><strong>If a tool isn't installed</strong></span></h2><div><pre dir="ltr"><code>command -v toolname
-apt search toolname
-sudo apt install package-name</code></pre></div><p><span>All these tools have Linux-compatible versions. Some require a graphical interface, and package availability depends on your Kali VM. Install only what the organisers permit.</span></p><p><span><span><strong>You don't need to memorise every command. Just remember which tool corresponds to which file type.</strong></span></span><span> That alone will help you get started on many challenges.</span></p></div></div></div><div></div><!--EndFragment-->
-</body>
-</html>OK SIA 😭 Here's **what each Kali tool actually does, when you should use it, and how to open it.**
 
 ## **1. Reverse engineering (RE)**
 
@@ -68,13 +49,13 @@ Steganography means hiding information inside images, audio or other files.
 
 ### **What a spectrogram does**
 
-[[Learning about Sound with Audacity – Physics Lens](https://images.openai.com/static-rsc-4/a0BTbzfE9ERMRi1YiRzfmzUWgt4Mb6oBXej9wdMlZguyw0BPex9DLR2UUgoUiZe2qwICk7XQxHszlfM4P1YbhcHR1hvjnouN2CqtW6wMnFw5RXz1LZYgG87Rz96-00Y87ERseuJPX9u64d9Pi34ruMumrmejsfqgDZnf_SPtwf8?purpose=inline)](https://images.openai.com/static-rsc-4/a0BTbzfE9ERMRi1YiRzfmzUWgt4Mb6oBXej9wdMlZguyw0BPex9DLR2UUgoUiZe2qwICk7XQxHszlfM4P1YbhcHR1hvjnouN2CqtW6wMnFw5RXz1LZYgG87Rz96-00Y87ERseuJPX9u64d9Pi34ruMumrmejsfqgDZnf_SPtwf8?purpose=inline)
+[Learning about Sound with Audacity – Physics Lens](https://images.openai.com/static-rsc-4/a0BTbzfE9ERMRi1YiRzfmzUWgt4Mb6oBXej9wdMlZguyw0BPex9DLR2UUgoUiZe2qwICk7XQxHszlfM4P1YbhcHR1hvjnouN2CqtW6wMnFw5RXz1LZYgG87Rz96-00Y87ERseuJPX9u64d9Pi34ruMumrmejsfqgDZnf_SPtwf8?purpose=inline)
 
 **Waveform**
 
 Shows sound amplitude over time.
 
-[[BEARCAT CTF 2026 WRITEUPS. Flag Format: BCCTF{} | by Fr1cTioN | Feb, 2026 | Medium](https://images.openai.com/static-rsc-4/pv4kL8F6ne5_eLiS006y185ByhC1EY70q5wCCecC98hh8f8Cby1g8nX7z4zRV1wgzDY9sj4kqe0Mg7rVeIyncODf8J8J9df-YF98Cp9pVJNJyovmY7tV8J31jj_dIqijFnvLaaZg7hLJEWqvzKVShstXoauEIlCW_9o80cr1VI4?purpose=inline)](https://images.openai.com/static-rsc-4/pv4kL8F6ne5_eLiS006y185ByhC1EY70q5wCCecC98hh8f8Cby1g8nX7z4zRV1wgzDY9sj4kqe0Mg7rVeIyncODf8J8J9df-YF98Cp9pVJNJyovmY7tV8J31jj_dIqijFnvLaaZg7hLJEWqvzKVShstXoauEIlCW_9o80cr1VI4?purpose=inline)
+[BEARCAT CTF 2026 WRITEUPS. Flag Format: BCCTF{} | by Fr1cTioN | Feb, 2026 | Medium](https://images.openai.com/static-rsc-4/pv4kL8F6ne5_eLiS006y185ByhC1EY70q5wCCecC98hh8f8Cby1g8nX7z4zRV1wgzDY9sj4kqe0Mg7rVeIyncODf8J8J9df-YF98Cp9pVJNJyovmY7tV8J31jj_dIqijFnvLaaZg7hLJEWqvzKVShstXoauEIlCW_9o80cr1VI4?purpose=inline)
 
 **Spectrogram**
 
@@ -176,7 +157,3 @@ command -v toolname
 apt search toolname
 sudo apt install package-name
 ```
-
-All these tools have Linux-compatible versions. Some require a graphical interface, and package availability depends on your Kali VM. Install only what the organisers permit.
-
-**You don't need to memorise every command. Just remember which tool corresponds to which file type.** That alone will help you get started on many challenges.
